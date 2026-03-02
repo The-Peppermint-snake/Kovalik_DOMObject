@@ -28,9 +28,9 @@ div.appendChild(list);
 let count = 1;
 const button = document.createElement("button");
 button.textContent = "add new list item";
-button.addEventListener(onclick, function() {
+button.addEventListener("click", function() {
     const newItem = document.createElement("il");
-    newItem.textContent = "new list item" + count;
+    newItem.textContent = "new list item " + count;
     list.appendChild(newItem);
     count++;
 })
